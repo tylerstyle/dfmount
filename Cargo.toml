@@ -1,12 +1,11 @@
 [package]
 name = "dfmount"
-version = "0.1.3"
+version = "0.1.4"
 edition = "2021"
 authors = ["tylerstyle <tylerstyle@users.noreply.github.com>"]
 description = "Modern forensic storage mounter, write-blocker and target unblocker TUI/CLI tool"
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/tylerstyle/dfmount"
-homepage = "https://github.com/tylerstyle/dfmount"
 readme = "README.md"
 keywords = ["forensics", "dfir", "write-blocker", "mount", "tui"]
 categories = ["command-line-utilities"]
