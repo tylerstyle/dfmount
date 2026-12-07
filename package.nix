@@ -26,7 +26,7 @@ let
 in
 rustPlatform.buildRustPackage {
   pname = "dfmount";
-  version = "0.1.4";
+  version = "0.1.5";
 
   inherit src;
   sourceRoot = "dfmount-src/dfmount";
